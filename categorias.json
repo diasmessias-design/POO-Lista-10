@@ -1,0 +1,14 @@
+[
+    {
+        "id": 1,
+        "descricao": "Computadores"
+    },
+    {
+        "id": 2,
+        "descricao": "Telefonia"
+    },
+    {
+        "id": 3,
+        "descricao": "Informática"
+    }
+]

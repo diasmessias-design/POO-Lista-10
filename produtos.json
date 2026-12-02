@@ -1,0 +1,16 @@
+[
+    {
+        "id": 2,
+        "descricao": "Notebook Dell",
+        "preco": 5445.0,
+        "estoque": 13,
+        "idCategoria": 2
+    },
+    {
+        "id": 3,
+        "descricao": "Iphone X",
+        "preco": 7150.0,
+        "estoque": 10,
+        "idCategoria": 2
+    }
+]
